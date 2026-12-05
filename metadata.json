@@ -1,0 +1,8 @@
+{
+  "name": "Gowtham Toys",
+  "description": "Playful kids toys, cute notebooks & diaries, vehicles, bubble blasters, and interactive gifts by Gowtham Toys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

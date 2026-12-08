@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story — Gowtham Toys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Dancing+Script:wght@700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Satisfy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" id="brandLogoTrigger" aria-label="Gowtham toys home">
+        <span class="brand-mark">GT</span>
+        <span class="brand-text-stack">
+          <span class="brand-title">Gowtham</span>
+          <span class="brand-sub">toys</span>
+        </span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop Toys</a></li>
+        <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+        <li><a href="about.html" class="active">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="nav-search-wrap">
+          <svg class="nav-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20L16.5 16.5"></path>
+          </svg>
+          <input type="search" id="headerSearchInput" class="nav-search-input" placeholder="Search toys..." aria-label="Search toys">
+        </div>
+        <button type="button" class="toybox-btn" data-open-toybox aria-label="Open Toy Box">
+          <span>🧸</span>
+          <span class="toybox-label-text">Toy Box</span>
+          <span class="toybox-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero-soft">
+      <div class="container">
+        <span class="hero-eyebrow">About Gowtham Toys</span>
+        <h1>Sparking Little Smiles Every Day</h1>
+        <p style="margin:0; max-width:60ch; color:var(--charcoal-soft); font-size:1.05rem;">
+          At Gowtham Toys, we believe kids’ everyday treasures—from their very first lock diary to a giggling talking bird cage or bubble wand—should feel joyful, durable, and thoughtfully priced for families across India.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="split-feature-grid" style="margin-bottom:32px;">
+          <div class="feature-panel cream-panel">
+            <div>
+              <span class="section-kicker">What We Curate</span>
+              <h3>Cute Stationery Meets Playful Wonder</h3>
+              <p style="color:var(--charcoal-soft);">
+                We start with kids’ favorite creative companions: illustrated hardcover notebooks, squishy 3D space diaries, and 3-in-1 LCD drawing pencil boxes—paired with hands-on toys, musical friends, and easy birthday gift sets.
+              </p>
+            </div>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="shop.html?category=notebooks-diaries" class="btn-primary">Browse Notebooks &amp; Diaries</a>
+              <a href="contact.html" class="btn-secondary">Talk to Us</a>
+            </div>
+          </div>
+
+          <div class="feature-panel mustard-panel">
+            <div class="story-photo-frame" style="height:100%; display:grid; place-items:center;">
+              <img src="notebooks-diaries-04.jpeg" alt="3D Space Astronaut Pop-Up Notebook" style="max-height:260px;">
+            </div>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card tone-sky">
+            <h3>1. Kid-Loved &amp; Parent-Approved</h3>
+            <p style="margin:0; color:var(--charcoal-soft);">
+              Every item is picked for bright, charming details, smooth edges, and real play value—from toddlers to pre-teens.
+            </p>
+          </article>
+
+          <article class="info-card tone-mustard">
+            <h3>2. Honest Indian Pricing (₹)</h3>
+            <p style="margin:0; color:var(--charcoal-soft);">
+              Starter diaries from ₹119, smart pencil boxes around ₹299–₹349, and joyful gift combos under ₹599.
+            </p>
+          </article>
+
+          <article class="info-card tone-cream">
+            <h3>3. Friendly WhatsApp Ordering</h3>
+            <p style="margin:0; color:var(--charcoal-soft);">
+              No confusing checkout forms. Add items to your Toy Box and send your order summary straight to <strong>7981854272</strong> on WhatsApp!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+            <span class="brand-mark">GT</span>
+            <strong style="font-family:var(--font-display); font-size:1.25rem;">Gowtham Toys</strong>
+          </div>
+          <p style="margin:0; color:var(--charcoal-soft); font-size:0.92rem; max-width:36ch;">
+            Kid-friendly notebooks, cute stationery, musical toys, and joyful gifts curated with love. Order directly via your Toy Box on WhatsApp!
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+            <li><a href="shop.html?category=stationery">Smart Stationery</a></li>
+            <li><a href="shop.html?category=bags-bottles">Cute Bags &amp; Bottles</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Connect With Us</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/917981854272" target="_blank" rel="noopener">WhatsApp / Phone: 7981854272</a></li>
+            <li><a href="mailto:gowthamgummadichannel@gmail.com">Email: gowthamgummadichannel@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/gowtham_kids_products?fqnt=cDQ5eWJpYmVwd2Vk" target="_blank" rel="noopener">Instagram: @gowtham_kids_products</a></li>
+            <li><a href="https://youtube.com/@gowthamkidsproducts?si=ZTvneTEec6qTTQUu" target="_blank" rel="noopener">YouTube: @gowthamkidsproducts</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Gowtham Toys. All rights reserved.</span>
+        <span>All prices in Indian Rupees (₹) • Direct WhatsApp Ordering</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="doodles.js"></script>
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Orders — Gowtham Toys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Dancing+Script:wght@700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Satisfy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" id="brandLogoTrigger" aria-label="Gowtham toys home">
+        <span class="brand-mark">GT</span>
+        <span class="brand-text-stack">
+          <span class="brand-title">Gowtham</span>
+          <span class="brand-sub">toys</span>
+        </span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop Toys</a></li>
+        <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="nav-search-wrap">
+          <svg class="nav-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20L16.5 16.5"></path>
+          </svg>
+          <input type="search" id="headerSearchInput" class="nav-search-input" placeholder="Search toys..." aria-label="Search toys">
+        </div>
+        <button type="button" class="toybox-btn" data-open-toybox aria-label="Open Toy Box">
+          <span>🧸</span>
+          <span class="toybox-label-text">Toy Box</span>
+          <span class="toybox-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero-soft">
+      <div class="container">
+        <span class="hero-eyebrow">Customer Support &amp; Bulk Gifts</span>
+        <h1>Say Hello to Gowtham Toys</h1>
+        <p style="margin:0; max-width:58ch; color:var(--charcoal-soft); font-size:1.05rem;">
+          Have a question about a product, birthday return gift quantities, or delivery? Reach us anytime on WhatsApp, phone, or email!
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="info-grid" style="margin-bottom:32px;">
+          <article class="info-card tone-sky">
+            <h3>📱 Phone &amp; WhatsApp Orders</h3>
+            <p style="margin:0; color:var(--charcoal-soft);">
+              Chat directly for quick order confirmation, toy videos, or return-gift bundles.
+            </p>
+            <p style="margin:8px 0 0; font-weight:800; font-size:1.1rem;">7981854272</p>
+            <a href="https://wa.me/917981854272" target="_blank" rel="noopener" class="contact-link-btn">Chat on WhatsApp</a>
+          </article>
+
+          <article class="info-card tone-mustard">
+            <h3>✉️ Email Support</h3>
+            <p style="margin:0; color:var(--charcoal-soft);">
+              For bulk school orders, collaborations, or general inquiries:
+            </p>
+            <p style="margin:8px 0 0; font-weight:800; word-break:break-word;">gowthamgummadichannel@gmail.com</p>
+            <a href="mailto:gowthamgummadichannel@gmail.com" class="contact-link-btn">Send Email</a>
+          </article>
+
+          <article class="info-card tone-cream">
+            <h3>📸 Instagram</h3>
+            <p style="margin:0; color:var(--charcoal-soft);">
+              See daily new arrivals, unboxing reels, and cute stationery drops!
+            </p>
+            <p style="margin:8px 0 0; font-weight:800;">@gowtham_kids_products</p>
+            <a href="https://www.instagram.com/gowtham_kids_products?fqnt=cDQ5eWJpYmVwd2Vk" target="_blank" rel="noopener" class="contact-link-btn">Follow on Instagram</a>
+          </article>
+
+          <article class="info-card tone-sky">
+            <h3>▶️ YouTube Channel</h3>
+            <p style="margin:0; color:var(--charcoal-soft);">
+              Watch live toy demos, musical features, and unboxing videos.
+            </p>
+            <p style="margin:8px 0 0; font-weight:800;">@gowthamkidsproducts</p>
+            <a href="https://youtube.com/@gowthamkidsproducts?si=ZTvneTEec6qTTQUu" target="_blank" rel="noopener" class="contact-link-btn">Watch on YouTube</a>
+          </article>
+        </div>
+
+        <div class="info-card" style="max-width:680px; margin:0 auto;">
+          <h3 style="font-size:1.35rem;">Send a Quick Question via WhatsApp</h3>
+          <p style="margin:0 0 14px; color:var(--charcoal-soft);">
+            Type your message below and it will open straight in WhatsApp to <strong>7981854272</strong>.
+          </p>
+          <form id="quickContactForm" style="display:flex; flex-direction:column; gap:12px;">
+            <div class="form-field">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" placeholder="e.g. Priya" required>
+            </div>
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="3" placeholder="Hi! I'd like to ask about..." required></textarea>
+            </div>
+            <button type="submit" class="btn-whatsapp" style="width:fit-content; padding:12px 26px;">
+              Send Message on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+            <span class="brand-mark">GT</span>
+            <strong style="font-family:var(--font-display); font-size:1.25rem;">Gowtham Toys</strong>
+          </div>
+          <p style="margin:0; color:var(--charcoal-soft); font-size:0.92rem; max-width:36ch;">
+            Kid-friendly notebooks, cute stationery, musical toys, and joyful gifts curated with love. Order directly via your Toy Box on WhatsApp!
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+            <li><a href="shop.html?category=stationery">Smart Stationery</a></li>
+            <li><a href="shop.html?category=bags-bottles">Cute Bags &amp; Bottles</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Connect With Us</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/917981854272" target="_blank" rel="noopener">WhatsApp / Phone: 7981854272</a></li>
+            <li><a href="mailto:gowthamgummadichannel@gmail.com">Email: gowthamgummadichannel@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/gowtham_kids_products?fqnt=cDQ5eWJpYmVwd2Vk" target="_blank" rel="noopener">Instagram: @gowtham_kids_products</a></li>
+            <li><a href="https://youtube.com/@gowthamkidsproducts?si=ZTvneTEec6qTTQUu" target="_blank" rel="noopener">YouTube: @gowthamkidsproducts</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Gowtham Toys. All rights reserved.</span>
+        <span>All prices in Indian Rupees (₹) • Direct WhatsApp Ordering</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('quickContactForm');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('contactName').value.trim();
+          const msg = document.getElementById('contactMessage').value.trim();
+          const text = `Hello Gowtham Toys! I am ${name}.\n${msg}`;
+          window.open(`https://wa.me/917981854272?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        });
+      }
+    });
+  </script>
+  <script src="doodles.js"></script>
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — Gowtham Toys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Dancing+Script:wght@700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Satisfy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" id="brandLogoTrigger" aria-label="Gowtham toys home">
+        <span class="brand-mark">GT</span>
+        <span class="brand-text-stack">
+          <span class="brand-title">Gowtham</span>
+          <span class="brand-sub">toys</span>
+        </span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active">Shop Toys</a></li>
+        <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="nav-search-wrap">
+          <svg class="nav-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20L16.5 16.5"></path>
+          </svg>
+          <input type="search" id="headerSearchInput" class="nav-search-input" placeholder="Search toys..." aria-label="Search toys">
+        </div>
+        <button type="button" class="toybox-btn" data-open-toybox aria-label="Open Toy Box">
+          <span>🧸</span>
+          <span class="toybox-label-text">Toy Box</span>
+          <span class="toybox-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container" id="productDetailRoot"></div>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">More to Explore</span>
+          <h2 class="section-title">You Might Also Love</h2>
+        </div>
+        <div class="product-grid" id="relatedProductsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+            <span class="brand-mark">GT</span>
+            <strong style="font-family:var(--font-display); font-size:1.25rem;">Gowtham Toys</strong>
+          </div>
+          <p style="margin:0; color:var(--charcoal-soft); font-size:0.92rem; max-width:36ch;">
+            Kid-friendly notebooks, cute stationery, musical toys, and joyful gifts curated with love. Order directly via your Toy Box on WhatsApp!
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+            <li><a href="shop.html?category=stationery">Smart Stationery</a></li>
+            <li><a href="shop.html?category=bags-bottles">Cute Bags &amp; Bottles</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Connect With Us</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/917981854272" target="_blank" rel="noopener">WhatsApp / Phone: 7981854272</a></li>
+            <li><a href="mailto:gowthamgummadichannel@gmail.com">Email: gowthamgummadichannel@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/gowtham_kids_products?fqnt=cDQ5eWJpYmVwd2Vk" target="_blank" rel="noopener">Instagram: @gowtham_kids_products</a></li>
+            <li><a href="https://youtube.com/@gowthamkidsproducts?si=ZTvneTEec6qTTQUu" target="_blank" rel="noopener">YouTube: @gowthamkidsproducts</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Gowtham Toys. All rights reserved.</span>
+        <span>All prices in Indian Rupees (₹) • Direct WhatsApp Ordering</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="doodles.js"></script>
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gowtham Toys — Cute Notebooks, Stationery & Fun Kids Toys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Dancing+Script:wght@700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Satisfy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" id="brandLogoTrigger" aria-label="Gowtham toys home">
+        <span class="brand-mark">GT</span>
+        <span class="brand-text-stack">
+          <span class="brand-title">Gowtham</span>
+          <span class="brand-sub">toys</span>
+        </span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop Toys</a></li>
+        <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="nav-search-wrap">
+          <svg class="nav-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20L16.5 16.5"></path>
+          </svg>
+          <input type="search" id="headerSearchInput" class="nav-search-input" placeholder="Search toys..." aria-label="Search toys">
+        </div>
+        <button type="button" class="toybox-btn" data-open-toybox aria-label="Open Toy Box">
+          <span>🧸</span>
+          <span class="toybox-label-text">Toy Box</span>
+          <span class="toybox-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Band with "G toys" -> "Gowtham" First-Scroll Reveal -->
+    <section class="hero-band">
+      <div class="container">
+        <div class="brand-reveal-stage" id="brandRevealStage">
+          <div class="reveal-word-wrap">
+            <div class="reveal-initial" aria-label="G toys">
+              <span class="g-badge">G</span>
+              <span>toys</span>
+            </div>
+            <div class="reveal-script-block" aria-label="Gowtham Toys">
+              <span class="reveal-script-word">Gowtham</span>
+              <span class="reveal-script-sub">Toys &amp; Stationery</span>
+            </div>
+          </div>
+          <span class="reveal-hint">↓ Scroll down to reveal</span>
+        </div>
+
+        <div class="hero-card">
+          <div>
+            <span class="hero-eyebrow">New Arrivals • ₹119 Onwards</span>
+            <h1 class="hero-headline">Little things.<br>Big imaginations.</h1>
+            <p class="hero-subtext">
+              Thoughtfully picked kids’ notebooks, secret lock diaries, smart LCD pencil boxes, talking toys, and playful gifts—ready to order straight to your WhatsApp.
+            </p>
+            <div class="hero-cta-group">
+              <a href="shop.html?category=notebooks-diaries" class="btn-primary">Shop Notebooks &amp; Diaries</a>
+              <a href="shop.html?category=all" class="btn-secondary">Explore All Toys</a>
+            </div>
+          </div>
+
+          <div class="hero-collage">
+            <a href="shop.html?category=notebooks-diaries" class="hero-mini-tile">
+              <img src="notebooks-diaries-01.jpeg" alt="Hello Cuties Secret Lock Diary">
+              <span>Secret Lock Diaries</span>
+            </a>
+            <a href="shop.html?category=notebooks-diaries" class="hero-mini-tile">
+              <img src="notebooks-diaries-04.jpeg" alt="3D Space Astronaut Pop-Up Notebook">
+              <span>3D Cover Notebooks</span>
+            </a>
+            <a href="product.html?id=talking-bird-cage" class="hero-mini-tile">
+              <img src="musical-bird-cage-1.jpeg" alt="Talking and Chirping Bird Cage Toy">
+              <span>Talking Bird Cage ▶</span>
+            </a>
+            <a href="product.html?id=dino-backpack-combo" class="hero-mini-tile">
+              <img src="bag-dino-backpack-set.jpeg" alt="3D Dinosaur Backpack Combo">
+              <span>Gift &amp; School Sets</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scalloped Wave Divider -->
+    <div class="hero-wave-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+        <path d="M0,0 L1200,0 L1200,12 Q1170,34 1140,12 Q1110,34 1080,12 Q1050,34 1020,12 Q990,34 960,12 Q930,34 900,12 Q870,34 840,12 Q810,34 780,12 Q750,34 720,12 Q690,34 660,12 Q630,34 600,12 Q570,34 540,12 Q510,34 480,12 Q450,34 420,12 Q390,34 360,12 Q330,34 300,12 Q270,34 240,12 Q210,34 180,12 Q150,34 120,12 Q90,34 60,12 Q30,34 0,12 Z" fill="#C6DFEE"/>
+      </svg>
+    </div>
+
+    <!-- Product / Age Finder Grid -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Product Finder</span>
+          <h2 class="section-title">Find the Perfect Play</h2>
+        </div>
+
+        <div class="finder-puzzle-grid">
+          <a href="shop.html?category=notebooks-diaries" class="puzzle-tile tone-mustard">
+            <span class="puzzle-label">Notebooks &amp; Diaries</span>
+            <div class="puzzle-img-frame">
+              <img src="notebooks-diaries-03.jpeg" alt="Sea Salt Bear Notebook">
+            </div>
+            <span class="puzzle-sub">₹119 – ₹249</span>
+          </a>
+
+          <a href="shop.html?age=2-4" class="puzzle-tile tone-sky">
+            <span class="puzzle-label">2–4 Years</span>
+            <div class="puzzle-img-frame">
+              <img src="learning-eduphone-dino.jpeg" alt="EduPhone Learning Toy">
+            </div>
+            <span class="puzzle-sub">Early Learning &amp; Music</span>
+          </a>
+
+          <a href="shop.html?age=5-7" class="puzzle-tile tone-cream">
+            <span class="puzzle-label">5–7 Years</span>
+            <div class="puzzle-img-frame">
+              <img src="stationery-lcd-box-blue.jpeg" alt="3-in-1 LCD Pencil Box">
+            </div>
+            <span class="puzzle-sub">School &amp; Play</span>
+          </a>
+
+          <a href="shop.html?age=8-12" class="puzzle-tile tone-sky">
+            <span class="puzzle-label">8–12 Years</span>
+            <div class="puzzle-img-frame">
+              <img src="notebooks-diaries-01.jpeg" alt="Cinnamoroll Lock Diary">
+            </div>
+            <span class="puzzle-sub">Lock Diaries &amp; Gadgets</span>
+          </a>
+
+          <a href="shop.html?category=bags-bottles" class="puzzle-tile tone-sky">
+            <span class="puzzle-label">Cute Bags &amp; Bottles</span>
+            <div class="puzzle-img-frame">
+              <img src="bag-cinnamoroll-blue.jpeg" alt="Cinnamoroll Mini Purse">
+            </div>
+            <span class="puzzle-sub">Silicone &amp; Slings</span>
+          </a>
+
+          <a href="shop.html?category=vehicles" class="puzzle-tile tone-cream">
+            <span class="puzzle-label">Cars &amp; Cruisers</span>
+            <div class="puzzle-img-frame">
+              <img src="vehicle-kuromi-spray-car.jpeg" alt="Kuromi Mist Spray Car">
+            </div>
+            <span class="puzzle-sub">Die-Cast &amp; LED</span>
+          </a>
+
+          <a href="shop.html?category=musical-learning" class="puzzle-tile tone-sky">
+            <span class="puzzle-label">Musical &amp; Talking</span>
+            <div class="puzzle-img-frame">
+              <img src="musical-dancing-duckling.jpeg" alt="Dancing Mist Duckling">
+            </div>
+            <span class="puzzle-sub">Lights &amp; Melodies</span>
+          </a>
+
+          <a href="shop.html?category=action-outdoor" class="puzzle-tile tone-mustard">
+            <span class="puzzle-label">Dinos &amp; Bubbles</span>
+            <div class="puzzle-img-frame">
+              <img src="outdoor-bubble-shark.jpeg" alt="Blue Shark Bubble Gun">
+            </div>
+            <span class="puzzle-sub">Outdoor Fun</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Split Play-Story & Gifting Showcase -->
+    <section class="section-pad" style="padding-top: 10px;">
+      <div class="container">
+        <div class="split-feature-grid">
+          <div class="feature-panel mustard-panel">
+            <div>
+              <span class="section-kicker" style="color:var(--charcoal);">Play-Story</span>
+              <h3>Made for Real, Everyday Joy</h3>
+            </div>
+            <div class="story-preview-wrap">
+              <div class="story-note-card">
+                <h4>The Magic of Play.</h4>
+                <p>From bedtime secret diaries to giggling talking birds and bubble-filled evenings, every item is handpicked for smiles.</p>
+                <a href="about.html">Read Our Story</a>
+              </div>
+              <div class="story-photo-frame">
+                <img src="game-flip-match.jpeg" alt="Flip and Match Memory Board Game">
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-panel sky-panel">
+            <div>
+              <span class="section-kicker">Gifting &amp; Combos</span>
+              <h3>Curated Gifting Made Easy</h3>
+            </div>
+            <div class="gifting-showcase">
+              <div class="story-photo-frame">
+                <img src="bag-dino-backpack-set.jpeg" alt="3D Dinosaur Backpack Combo Set">
+              </div>
+              <div>
+                <div class="gifting-circles">
+                  <div class="gifting-circle">
+                    <img src="notebooks-diaries-05.jpeg" alt="Sea Salt Bear Cheesecake Notebook">
+                  </div>
+                  <div class="gifting-circle">
+                    <img src="stationery-lcd-box-green.jpeg" alt="Green LCD Pencil Box">
+                  </div>
+                </div>
+                <p style="margin:0 0 12px; font-size:0.92rem; color:var(--charcoal-soft);">
+                  Birthday return gifts, school-ready combos, and cute stationery sets delivered with quick WhatsApp support.
+                </p>
+                <a href="shop.html?category=all" class="btn-primary">Build Your Toy Box</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Picks Grid (Live from store.js) -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Handpicked Favorites</span>
+          <h2 class="section-title">Featured Picks at Gowtham Toys</h2>
+        </div>
+
+        <div class="product-grid" id="homeFeaturedGrid"></div>
+
+        <div style="text-align:center; margin-top:28px;">
+          <a href="shop.html?category=all" class="btn-secondary">View Complete Toy &amp; Stationery Catalog →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+            <span class="brand-mark">GT</span>
+            <strong style="font-family:var(--font-display); font-size:1.25rem;">Gowtham Toys</strong>
+          </div>
+          <p style="margin:0; color:var(--charcoal-soft); font-size:0.92rem; max-width:36ch;">
+            Kid-friendly notebooks, cute stationery, musical toys, and joyful gifts curated with love. Order directly via your Toy Box on WhatsApp!
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=notebooks-diaries">Notebooks &amp; Diaries</a></li>
+            <li><a href="shop.html?category=stationery">Smart Stationery</a></li>
+            <li><a href="shop.html?category=bags-bottles">Cute Bags &amp; Bottles</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Connect With Us</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/917981854272" target="_blank" rel="noopener">WhatsApp / Phone: 7981854272</a></li>
+            <li><a href="mailto:gowthamgummadichannel@gmail.com">Email: gowthamgummadichannel@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/gowtham_kids_products?fqnt=cDQ5eWJpYmVwd2Vk" target="_blank" rel="noopener">Instagram: @gowtham_kids_products</a></li>
+            <li><a href="https://youtube.com/@gowthamkidsproducts?si=ZTvneTEec6qTTQUu" target="_blank" rel="noopener">YouTube: @gowthamkidsproducts</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Gowtham Toys. All rights reserved.</span>
+        <span>All prices in Indian Rupees (₹) • Direct WhatsApp Ordering</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="doodles.js"></script>
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
